@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode | default "de-ch" }}">
+<head>
+  {{ partial "head.html" . }}
+</head>
+<body>
+  <header><a href="{{ "/" | relURL }}">{{ .Site.Title }}</a></header>
+  <main>{{ block "main" . }}{{ end }}</main>
+  <footer>Testseite – keine echten Inhalte.</footer>
+</body>
+</html>

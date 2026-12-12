@@ -1,0 +1,4 @@
+name = "anni-test"
+license = "MIT"
+description = "Minimales Test-Theme (baseof + head-Partial) für die Hugo-Anbindung"
+min_version = "0.120.0"

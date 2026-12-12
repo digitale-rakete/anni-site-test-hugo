@@ -1,0 +1,9 @@
+# Testseite für den Staging-Test der Hugo-Anbindung (Fall #36). Keine echten Inhalte, nicht für Suchmaschinen.
+baseURL = "https://example.invalid/"   # im Build ersetzt durch die Pages-Adresse (--baseURL)
+languageCode = "de-ch"
+title = "Hugo-Testseite"
+theme = "anni-test"
+enableRobotsTXT = false   # static/robots.txt wird unverändert ausgeliefert
+
+[params]
+  description = "Testseite ohne echte Inhalte."
